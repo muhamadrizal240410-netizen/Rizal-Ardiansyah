@@ -15,7 +15,7 @@ B. Analisis Perlindungan HAKI Produk
 		• Kode Sumber (Source Code): HTML5, CSS3, dan JavaScript untuk antarmuka pengguna (frontend) serta PHP dan MySQL untuk logika server dan basis data (backend).
 		• Desain Antarmuka (UI/UX Design): Tata letak halaman (layout), skema warna bertema kopi (cokelat dan krem), serta komponen antarmuka halaman login, kasir, menu, laporan, dan manajemen user.
 		• Dokumen Petunjuk Penggunaan (User Manual): Dokumentasi aplikasi (README.md) dan panduan penggunaan untuk kasir serta admin.
-	• Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Rafka Apriansyah. Seluruh hak dilindungi undang-undang.
+	• Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Rizal Ardiansyah. Seluruh hak dilindungi undang-undang.
 2. Merek (Trademark):
 	• Nama Brand: Temara Coffee
 	• Logo & Elemen Visual: Logo berwarna krem dengan tulisan "TEMARA", Better Mood" bernuansa cokelat khas kedai kopi.
@@ -33,7 +33,7 @@ Saya memilih MIT License karena ingin aplikasi Temara Coffee dapat dimanfaatkan 
 
 MIT License
 
-Copyright (c) 2026 Rafka Apriansyah
+Copyright (c) 2026 Rizal Ardiansyah
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
